@@ -135,3 +135,50 @@
 **Skills demonstrated:** Regular expressions, raw pattern construction, `re.findall()`, log parsing, list comparison, iteration, and indicator triage.
 
 [Open the PDF version](labs/09-regular-expressions.pdf) · [Open the original HTML export](labs/09-regular-expressions-original.html)
+
+## Lab 10 - Import and Parse a Text File
+
+**Purpose:** Use Python file-handling techniques to prepare security logs and access-control data for analysis.
+
+**Work completed:**
+
+- Opened and read a login log with a `with` statement and `open()`.
+- Stored file contents in a string and converted them into a list with `.split()`.
+- Appended a new log entry to support further analysis.
+- Created, wrote, reopened, and verified a text file containing approved IP addresses.
+
+**Skills demonstrated:** File modes, context managers, `open()`, `.read()`, `.write()`, `.split()`, file append mode, and security-log parsing.
+
+[Open the completed lab](labs/10-text-file-import-and-parsing.pdf)
+
+## Lab 11 - Create Another Algorithm
+
+**Purpose:** Automate maintenance of an IP allow list used to control access to restricted information.
+
+**Work completed:**
+
+- Read IP addresses from an allow-list text file.
+- Converted the imported data from a string into a list.
+- Removed addresses whose access had been revoked.
+- Converted the updated list back into a string and rewrote the original file.
+- Combined the full workflow into a reusable `update_file()` function.
+
+**Skills demonstrated:** File parsing, list mutation, membership checks, iteration, `.split()`, `.join()`, file rewriting, functions, and access-control automation.
+
+[Open the completed lab](labs/11-allow-list-update-algorithm.pdf)
+
+## Lab 12 - Debug Python Code
+
+**Purpose:** Diagnose and correct errors that could prevent security automation from running reliably.
+
+**Work completed:**
+
+- Corrected missing punctuation, delimiters, and parentheses that caused syntax errors.
+- Fixed variable usage, indentation, and comparison logic in an approved-user check.
+- Resolved an out-of-range list index exception.
+- Repaired file-handling and string-method errors in an IP allow-list workflow.
+- Corrected index-based logic that mapped operating systems to patch dates.
+
+**Skills demonstrated:** Systematic debugging, syntax errors, exceptions, logic errors, indexing, indentation, method calls, and validation through repeated execution.
+
+[Open the completed lab](labs/12-debugging-python-code.pdf)

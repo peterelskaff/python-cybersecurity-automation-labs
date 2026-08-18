@@ -1,6 +1,6 @@
 # Python Automation for Cybersecurity - Lab Portfolio
 
-This repository presents my hands-on work from **Automate Cybersecurity Tasks with Python**. The nine labs show a clear progression from Python fundamentals to practical security automation involving access decisions, login analysis, device validation, log parsing, and regular expressions.
+This repository presents my hands-on work from **Automate Cybersecurity Tasks with Python**. The twelve labs show a clear progression from Python fundamentals to practical security automation involving access decisions, login analysis, device validation, log parsing, file handling, and debugging.
 
 ## What this portfolio demonstrates
 
@@ -8,6 +8,8 @@ This repository presents my hands-on work from **Automate Cybersecurity Tasks wi
 - Security-focused problem solving: login controls, allow-list checks, device-to-user matching, and anomaly detection
 - Data extraction and analysis: string slicing, list operations, and regular expressions
 - Reusable automation: functions, parameters, return values, and structured decision logic
+- File operations: safely reading, parsing, updating, and rewriting security-related text files
+- Debugging: identifying and correcting syntax errors, exceptions, and logic errors
 - Technical documentation: completed notebook tasks, outputs, and written observations
 
 ## Lab overview
@@ -23,12 +25,15 @@ This repository presents my hands-on work from **Automate Cybersecurity Tasks wi
 | 07 | String processing | Standardizing IDs and extracting device and URL components | [View PDF](labs/07-string-processing.pdf) |
 | 08 | Access-control algorithm | Matching approved users with assigned devices using nested logic | [View PDF](labs/08-access-control-algorithm.pdf) |
 | 09 | Regular expressions | Extracting device IDs and IP addresses from security logs | [View PDF](labs/09-regular-expressions.pdf) / [Original HTML](labs/09-regular-expressions-original.html) |
+| 10 | Text-file import and parsing | Reading security logs and creating an IP allow-list file | [View PDF](labs/10-text-file-import-and-parsing.pdf) |
+| 11 | Allow-list update algorithm | Removing revoked IP addresses and rewriting an access-control file | [View PDF](labs/11-allow-list-update-algorithm.pdf) |
+| 12 | Python debugging | Diagnosing syntax, runtime, and logic errors in security automation code | [View PDF](labs/12-debugging-python-code.pdf) |
 
 Detailed descriptions of every lab are available in [LABS.md](LABS.md).
 
 ## Skills and tools
 
-`Python` · `Jupyter Notebook` · `Regular Expressions` · `Access Control` · `Log Analysis` · `Security Automation` · `Data Validation`
+`Python` · `Jupyter Notebook` · `Regular Expressions` · `File Handling` · `Debugging` · `Access Control` · `Log Analysis` · `Security Automation` · `Data Validation`
 
 ## Repository structure
 
@@ -46,7 +51,10 @@ python-cybersecurity-automation-labs/
     ├── 07-string-processing.pdf
     ├── 08-access-control-algorithm.pdf
     ├── 09-regular-expressions.pdf
-    └── 09-regular-expressions-original.html
+    ├── 09-regular-expressions-original.html
+    ├── 10-text-file-import-and-parsing.pdf
+    ├── 11-allow-list-update-algorithm.pdf
+    └── 12-debugging-python-code.pdf
 ```
 
 ## Notes
