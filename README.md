@@ -1,6 +1,8 @@
-# Python Automation for Cybersecurity - Lab Portfolio
+# Python Automation for Cybersecurity - Completed Lab Portfolio
 
-This repository presents my hands-on work from **Automate Cybersecurity Tasks with Python**. The twelve labs show a clear progression from Python fundamentals to practical security automation involving access decisions, login analysis, device validation, log parsing, file handling, and debugging.
+This repository presents my completed hands-on work from **Automate Cybersecurity Tasks with Python**. All twelve course labs are included, showing a clear progression from Python fundamentals to practical security automation involving access decisions, login analysis, device validation, log parsing, file handling, and debugging.
+
+> **Course status: Completed — 12 of 12 labs**
 
 ## What this portfolio demonstrates
 
@@ -60,10 +62,10 @@ python-cybersecurity-automation-labs/
 ## Notes
 
 - The lab files are snapshots of completed notebook activities.
-- The final lab was originally exported as HTML; a PDF version is included for consistency while the original export is preserved.
+- Lab 09 was originally exported as HTML; a PDF version is included for consistency while the original export is preserved.
 - Usernames, device IDs, IP addresses, and log entries shown in the labs are educational sample data rather than real operational records.
 - This is a personal learning portfolio and is not an official Google or Coursera repository.
 
-## Ongoing development
+## Portfolio summary
 
-This portfolio will be expanded as I complete additional labs and cybersecurity automation projects.
+Completing these labs strengthened my ability to use Python to automate common cybersecurity tasks, analyze security-related data, maintain access-control information, and debug code systematically. This repository serves as the final portfolio for the completed course.
